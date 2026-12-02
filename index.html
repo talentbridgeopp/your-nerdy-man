@@ -1,66 +1,139 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#170d2d">
-<meta name="description" content="A little reminder from your nerdy man: you are loved, strong, beautiful, and never alone.">
-<title>For My Beautiful Wife 💜</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10091f">
+<meta name="description" content="A beautiful little corner of the internet made to remind you that you are strong, beautiful, deeply loved, and never alone.">
+<title>For My Beautiful Wife — Always Yours 💜</title>
 <style>
-:root{color-scheme:dark;--ink:#fff8ff;--muted:#e1d3f1;--lav:#d9b9ff;--pink:#f4b8e5;--gold:#ffe4a8}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:radial-gradient(ellipse at 18% 12%,#58347c 0,transparent 38%),radial-gradient(ellipse at 85% 75%,#48235f 0,transparent 42%),linear-gradient(145deg,#120a22,#24103d 55%,#10091e);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.4;background-image:radial-gradient(2px 2px at 20% 30%,white 50%,transparent 60%),radial-gradient(1px 1px at 70% 20%,white 50%,transparent 60%),radial-gradient(2px 2px at 85% 60%,#f5cfff 50%,transparent 60%),radial-gradient(1px 1px at 40% 80%,white 50%,transparent 60%);background-size:230px 190px,190px 230px,280px 260px,170px 210px;animation:twinkle 5s ease-in-out infinite alternate}
-@keyframes twinkle{to{opacity:.8;transform:translateY(-5px)}}@keyframes float{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-18px) rotate(5deg)}}@keyframes pulse{50%{transform:scale(1.07);text-shadow:0 0 25px #f4b8e5}}
-main{width:min(920px,92%);margin:auto;padding:52px 0 70px;position:relative}.top{text-align:center;margin:10px 0 28px}.eyebrow{font:600 .75rem/1.4 system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--lav)}h1{font-size:clamp(2.7rem,8vw,5.8rem);line-height:.98;margin:18px 0;color:#fff;text-shadow:0 5px 35px #c68bff55}h1 span{color:var(--pink);display:block;font-style:italic}.heart{font-size:2.2rem;display:inline-block;animation:pulse 2.1s ease-in-out infinite}.subtitle{font:1rem/1.7 system-ui,sans-serif;color:var(--muted);max-width:600px;margin:18px auto}
-.card{background:linear-gradient(145deg,#ffffff16,#ffffff09);border:1px solid #e9cfff40;border-radius:28px;padding:clamp(24px,5vw,48px);box-shadow:0 25px 90px #05020d66, inset 0 1px #ffffff20;backdrop-filter:blur(12px);margin:26px 0}
-.note{font-size:clamp(1.12rem,2.6vw,1.42rem);line-height:1.9;color:#fff8ff}.note p{margin:0 0 18px}.note p:last-child{margin:0}.signature{color:var(--pink);font-style:italic;font-size:1.5rem;margin-top:25px!important}
-h2{text-align:center;font-size:clamp(1.7rem,4vw,2.4rem);margin:0 0 15px;color:#f4d9ff}.center{text-align:center}.small{font: .96rem/1.7 system-ui,sans-serif;color:var(--muted)}
-.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:24px}.pillar{padding:22px 14px;text-align:center;border-radius:20px;background:#ffffff0d;border:1px solid #e8caff26}.pillar b{display:block;font-size:1.2rem;color:#f6d9ff;margin:8px 0}.pillar span{font: .86rem/1.5 system-ui,sans-serif;color:var(--muted)}
-button{font:600 1rem system-ui,sans-serif;border:0;border-radius:999px;padding:15px 25px;color:#27123c;background:linear-gradient(110deg,#f6c9ee,#d9b8ff 60%,#ffe6ba);box-shadow:0 8px 30px #d79aff38;cursor:pointer;transition:transform .2s,box-shadow .2s}button:hover{transform:translateY(-3px);box-shadow:0 12px 36px #d79aff66}button:focus-visible{outline:3px solid white;outline-offset:4px}.hug{margin-top:24px}.reveal{display:none;margin:25px auto 0;max-width:580px;padding:22px;border-radius:18px;background:#170d2d99;border:1px solid #e7c8ff55;color:#fff;font-size:1.15rem;line-height:1.8}.reveal.show{display:block;animation:appear .5s ease}@keyframes appear{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.joke{font-size:1.35rem;line-height:1.7;text-align:center;color:#fff}.joke em{color:var(--gold)}footer{text-align:center;padding:20px;color:#cbb9dc;font: .85rem/1.7 system-ui,sans-serif}.sparkle{color:var(--pink)}
-@media(max-width:620px){main{padding-top:35px}.pillars{grid-template-columns:1fr}.pillar{padding:16px}.card{border-radius:22px}}
+:root{color-scheme:dark;--bg:#10091f;--panel:rgba(255,255,255,.075);--line:rgba(238,210,255,.18);--white:#fffaff;--muted:#d8c9e8;--lilac:#d9b9ff;--pink:#f3b8df;--gold:#ffe3ad;--deep:#211135}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 12% 8%,#603c7d 0,transparent 35%),radial-gradient(ellipse at 92% 36%,#482254 0,transparent 34%),linear-gradient(150deg,#10091f,#21102f 54%,#10091f);color:var(--white);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.38;background-image:radial-gradient(2px 2px at 18% 24%,#fff 50%,transparent 60%),radial-gradient(1px 1px at 73% 17%,#fff 50%,transparent 60%),radial-gradient(2px 2px at 86% 68%,#f5cfff 50%,transparent 60%),radial-gradient(1px 1px at 38% 82%,#fff 50%,transparent 60%);background-size:230px 190px,190px 230px,280px 260px,170px 210px;z-index:-1}
+.orb{position:fixed;width:280px;height:280px;border-radius:50%;filter:blur(80px);opacity:.18;pointer-events:none;z-index:-1;background:#bb7bff;top:32%;left:-160px}.orb.two{background:#ec8ecb;left:auto;right:-170px;top:70%}
+.wrap{width:min(1000px,92%);margin:auto;padding:30px 0 70px}.nav{display:flex;justify-content:space-between;align-items:center;padding:12px 2px 28px;font:600 .78rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#eadcf7}.brand{display:flex;gap:10px;align-items:center}.brand-mark{display:grid;place-items:center;width:34px;height:34px;border:1px solid var(--line);border-radius:50%;color:var(--pink);font-size:1.1rem}.nav-note{color:#cbb7dd;font-weight:400;letter-spacing:.04em;text-transform:none}
+.hero{text-align:center;padding:56px 0 48px;position:relative}.eyebrow{font:600 .72rem system-ui,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--lilac)}.hero-heart{font-size:2rem;margin:20px 0 10px;display:inline-block;animation:heartbeat 2.5s ease-in-out infinite}h1{font-size:clamp(3.4rem,10vw,7.6rem);line-height:.88;letter-spacing:-.055em;margin:8px 0 22px;text-shadow:0 10px 60px #d59aff38}h1 span{display:block;color:var(--pink);font-style:italic;font-weight:400}.hero-copy{max-width:620px;margin:0 auto;color:var(--muted);font:1.04rem/1.85 system-ui,sans-serif}.scroll-hint{display:inline-flex;gap:9px;align-items:center;margin-top:28px;color:#d9c3eb;text-decoration:none;font: .78rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}.scroll-hint:hover{color:white}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:30px;padding:clamp(24px,5vw,52px);box-shadow:0 26px 90px #05020d55,inset 0 1px rgba(255,255,255,.13);backdrop-filter:blur(16px);margin:22px 0}.letter-top{display:flex;align-items:center;gap:12px;margin-bottom:24px;color:var(--pink);font:600 .72rem system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}.letter-top:after{content:"";height:1px;background:var(--line);flex:1}.letter{font-size:clamp(1.08rem,2.5vw,1.34rem);line-height:1.95;color:#fff9ff}.letter p{margin:0 0 18px}.letter p:last-child{margin:0}.letter strong{color:#f8d6ee}.signoff{font-size:1.5rem;font-style:italic;color:var(--pink);margin-top:26px!important}
+h2{text-align:center;font-size:clamp(1.8rem,4vw,2.8rem);font-weight:400;letter-spacing:-.025em;margin:0 0 12px}.section-sub{text-align:center;max-width:580px;margin:0 auto;color:var(--muted);font: .94rem/1.8 system-ui,sans-serif}.values{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:32px}.value{border:1px solid #ecd5ff20;background:#ffffff08;border-radius:22px;padding:25px 20px;text-align:center}.value-icon{font-size:1.7rem;color:var(--pink)}.value h3{font-size:1.35rem;font-weight:400;color:#f5dfff;margin:12px 0 8px}.value p{font: .88rem/1.65 system-ui,sans-serif;color:var(--muted);margin:0}
+.need-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;margin-top:28px}.need{min-height:112px;padding:18px 10px;border-radius:18px;border:1px solid var(--line);background:#ffffff08;color:var(--white);cursor:pointer;font: .9rem system-ui,sans-serif;transition:.2s}.need span{display:block;font-size:1.65rem;margin-bottom:9px}.need:hover,.need[aria-pressed=true]{transform:translateY(-3px);background:#e6c5ff20;border-color:#e8c4ff88;box-shadow:0 10px 30px #09031355}.response{display:none;margin:22px auto 0;max-width:650px;text-align:center;padding:22px 24px;border-radius:20px;background:#130b21a8;border:1px solid #e8c7ff4a;font-size:1.15rem;line-height:1.8;color:#fff}.response.visible{display:block;animation:rise .35s ease}
+.breath-box{text-align:center}.breath-circle{width:156px;height:156px;border-radius:50%;border:1px solid #f1caff7a;margin:28px auto 18px;display:grid;place-items:center;background:radial-gradient(circle,#e4baff25,#ffffff05 70%);box-shadow:0 0 55px #dba5ff22;transition:transform 4s ease-in-out}.breath-circle.inhale{transform:scale(1.2)}.breath-circle.exhale{transform:scale(.86)}.breath-circle span{font: .9rem system-ui,sans-serif;color:#f9eaff}.breath-status{min-height:28px;color:var(--muted);font: .9rem system-ui,sans-serif}.btn{border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(110deg,#f7c9eb,#d8b8ff 62%,#ffe6b7);color:#291438;font:700 .92rem system-ui,sans-serif;cursor:pointer;box-shadow:0 8px 28px #d79aff35;transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 35px #d79aff60}.btn:focus-visible,.need:focus-visible,a:focus-visible{outline:3px solid white;outline-offset:4px}
+.promise{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin-top:28px}.promise div{padding:19px 20px;border-radius:17px;background:#ffffff08;border:1px solid #ead0ff20;font: .92rem/1.65 system-ui,sans-serif;color:#f2e8fa}.promise b{color:var(--pink);font-weight:600}
+.joke{text-align:center;font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.7;margin:26px 0 10px}.joke em{color:var(--gold);font-style:italic}.joke-small{text-align:center;color:var(--muted);font: .88rem/1.7 system-ui,sans-serif}
+.affirmation{text-align:center;font-size:clamp(1.25rem,3vw,1.8rem);line-height:1.6;color:#fbeaff;font-style:italic;min-height:84px;display:grid;place-items:center;margin:20px auto;max-width:650px}.footer{text-align:center;padding:38px 10px 10px;color:#c9b6d9;font: .82rem/1.8 system-ui,sans-serif}.footer .tiny-heart{color:var(--pink);font-size:1.1rem}
+@keyframes heartbeat{0%,100%{transform:scale(1)}8%{transform:scale(1.13)}16%{transform:scale(1)}24%{transform:scale(1.08)}32%{transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(max-width:680px){.wrap{padding-top:18px}.nav-note{display:none}.hero{padding:42px 0}.values{grid-template-columns:1fr}.value{padding:20px}.need-grid{grid-template-columns:repeat(2,1fr)}.promise{grid-template-columns:1fr}.panel{border-radius:23px}.hero-copy{font-size:.96rem}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<main>
-<header class="top">
-<div class="eyebrow">a little love note, just for you</div>
-<div class="heart" aria-hidden="true">💜</div>
-<h1>Hey, <span>Beautiful</span></h1>
-<p class="subtitle">In case today has been a little heavy, here's your reminder from the one who's always in your corner.</p>
+<div class="orb"></div><div class="orb two"></div>
+<main class="wrap">
+<nav class="nav" aria-label="Page identity"><div class="brand"><span class="brand-mark">♡</span><span>Just for you</span></div><span class="nav-note">A little corner of love · made by your husband</span></nav>
+<header class="hero">
+<div class="eyebrow">For the woman who means everything</div>
+<div class="hero-heart" aria-hidden="true">💜</div>
+<h1>Hey, <span>Beautiful.</span></h1>
+<p class="hero-copy">Pause for a second, take a breath, and let your favourite nerd remind you of something important: you are loved more than you know, especially on the hard days.</p>
+<a class="scroll-hint" href="#letter">A note from your man <span aria-hidden="true">↓</span></a>
 </header>
-<section class="card note" aria-label="A message from your husband">
+<section class="panel" id="letter" aria-label="A letter from your husband">
+<div class="letter-top">Open whenever you need reminding</div>
+<div class="letter">
 <p>My beautiful wife,</p>
-<p>I know the past few days haven't been the easiest. I wish I could scoop up every worry, every frustrating moment, and every bit of stress and make it disappear. Since I haven't figured out how to do that yet (I'm working on the technology 😅), I want you to remember this:</p>
-<p><strong>You are strong.</strong> Even on the days when you feel tired. Even when you doubt yourself. You are <strong>beautiful</strong> in ways you see and in a hundred little ways you might not notice. A rough few days do not take away one bit of your light.</p>
-<p>You don't have to pretend you're okay with me. You don't have to carry everything by yourself or be strong every single second. Lean on me. Let me listen, let me help, let me hold you close. Whatever today looks like, we face it together.</p>
-<p>Your nerdy man has your back. I'm on your team on the easy days, the messy days, the quiet days, and every day in between. I love you, I'm proud of you, and I'm not going anywhere.</p>
-<p class="signature">Always your man. Always your safe place. 💜</p>
-</section>
-<section class="card">
-<h2>Three things I hope you never forget</h2>
-<div class="pillars">
-<div class="pillar"><div class="heart">✦</div><b>You are strong</b><span>You have made it through hard days before. You can take this one moment at a time.</span></div>
-<div class="pillar"><div class="heart">♡</div><b>You are beautiful</b><span>Not just in how you look, but in your heart, your spirit, and the way you are you.</span></div>
-<div class="pillar"><div class="heart">∞</div><b>You are loved</b><span>You never have to earn my love by having a perfect day. It's yours, always.</span></div>
+<p>I know these past few days have been rough, and I wish I could take every worry off your shoulders and give you nothing but peace. I may not be able to make every difficult thing disappear, but I need you to know this: <strong>you do not have to face any of it alone.</strong></p>
+<p>You are strong, even when you're exhausted. You are beautiful, even when you don't feel your best. And you are incredible, even when the day doesn't go the way you hoped. A hard week does not define you. A difficult moment does not dim your light.</p>
+<p>Please don't feel like you have to keep it all together around me. You can talk, vent, cry, be quiet, laugh, or do absolutely nothing. I don't need you to be perfect. I just want you to know that you have someone beside you, ready to listen, help, hold you close, and remind you how special you are.</p>
+<p>I'm proud of you. I'm grateful for you. And no matter what today brings, we're a team. On the beautiful days and the messy ones, your man has your back. Always.</p>
+<p class="signoff">All my love, always. 💜</p>
 </div>
 </section>
-<section class="card center">
-<h2>Emergency hug button</h2>
-<p class="small">For whenever the day gets too loud, or you just need a reminder that your favourite nerd is right here.</p>
-<button class="hug" id="hugButton" type="button" aria-expanded="false" aria-controls="hugMessage">I need a hug 💜</button>
-<div class="reveal" id="hugMessage" role="status">Come here, gorgeous. Imagine the biggest, warmest, longest hug. No fixing, no pressure, no need to explain. Just you, me, and a little reminder that you are not alone. I'm right here. 💜</div>
+<section class="panel">
+<h2>Three things that will never change</h2><p class="section-sub">No bad day gets to rewrite these truths.</p>
+<div class="values">
+<article class="value"><div class="value-icon">✧</div><h3>You are strong.</h3><p>Strength isn't never getting tired. It's being human, taking a breath, and trying again when you're ready.</p></article>
+<article class="value"><div class="value-icon">♡</div><h3>You are beautiful.</h3><p>Your smile, your heart, your spirit, your little ways of being you. All of it. Every version of you.</p></article>
+<article class="value"><div class="value-icon">∞</div><h3>You are loved.</h3><p>You never have to earn my love with a good mood or a perfect day. It is yours, without conditions.</p></article>
+</div>
 </section>
-<section class="card">
-<h2>A very important joke 🤓</h2>
-<p class="joke">Are you made of copper and tellurium?<br><em>Because you're Cu-Te!</em> 😂💜</p>
-<p class="small center">I know, I know. My jokes are terrible. Good thing I'm handsome. (Please laugh. I need this.)</p>
+<section class="panel">
+<h2>What does your heart need right now?</h2><p class="section-sub">Pick one. Your personal nerd has a response ready.</p>
+<div class="need-grid">
+<button class="need" type="button" data-kind="hug" aria-pressed="false"><span>🫂</span>I need a hug</button>
+<button class="need" type="button" data-kind="listen" aria-pressed="false"><span>🤍</span>I need to talk</button>
+<button class="need" type="button" data-kind="boost" aria-pressed="false"><span>✨</span>I need a boost</button>
+<button class="need" type="button" data-kind="laugh" aria-pressed="false"><span>🤓</span>Make me laugh</button>
+</div>
+<div class="response" id="response" role="status" aria-live="polite"></div>
 </section>
-<footer>Made with an unreasonable amount of love, a little HTML, and one very nerdy husband. <span class="sparkle">✧</span><br>Whenever you need this reminder, come back and read it again. 💜</footer>
+<section class="panel breath-box">
+<h2>Let's take one tiny pause</h2><p class="section-sub">You don't have to solve everything right now. Just breathe with me for a moment.</p>
+<div class="breath-circle" id="breathCircle" aria-hidden="true"><span id="breathWord">Ready?</span></div>
+<p class="breath-status" id="breathStatus" aria-live="polite">A gentle breathing reset. No pressure, just a moment for you.</p>
+<button class="btn" id="breathButton" type="button">Start a calm minute</button>
+</section>
+<section class="panel">
+<h2>A few promises from me</h2><p class="section-sub">Not fancy promises. The everyday kind that matter.</p>
+<div class="promise">
+<div>♡ <b>I will listen.</b> You don't have to find the perfect words.</div>
+<div>♡ <b>I will stand with you.</b> Your problems are not yours to carry alone.</div>
+<div>♡ <b>I will remind you.</b> Especially when you forget how amazing you are.</div>
+<div>♡ <b>I will keep choosing us.</b> On easy days and difficult ones.</div>
+</div>
+</section>
+<section class="panel">
+<h2>And now, a terrible joke…</h2>
+<p class="joke">Are you made of copper and tellurium?<br><em>Because you're Cu-Te.</em> 😂💜</p>
+<p class="joke-small">I know. That was element-ary comedy. Please don't leave me for a comedian.</p>
+</section>
+<section class="panel">
+<h2>One last thing to remember</h2>
+<div class="affirmation" id="affirmation">“You are allowed to have hard days and still be the wonderful woman I adore.”</div>
+<div class="center"><button class="btn" id="affirmButton" type="button">Remind me again ✨</button></div>
+</section>
+<footer class="footer">Built with love, purple pixels, and one very devoted, very nerdy husband.<br><span class="tiny-heart">♥</span> Whenever you need a reminder, this little corner is here for you. <span class="tiny-heart">♥</span></footer>
 </main>
 <script>
-const button=document.getElementById('hugButton');
-const message=document.getElementById('hugMessage');
-button.addEventListener('click',()=>{const open=message.classList.toggle('show');button.setAttribute('aria-expanded',String(open));button.textContent=open?'One more hug? 💜':'I need a hug 💜';});
+const replies={
+hug:"Come here, gorgeous. Here's the biggest, warmest, no-rush hug. You can rest your head, let the day go for a minute, and just breathe. I've got you. 🫂💜",
+listen:"I'm here, sweetheart. You don't need to fix your feelings or make them sound neat. Tell me everything, tell me a little, or say nothing at all. I'll listen. 🤍",
+boost:"Look at you: still showing up, still caring, still being you through a difficult stretch. That is not small. You are capable, you are beautiful, and you are so much more than this rough patch. ✨",
+laugh:"Why did the husband bring a ladder to romance? Because he wanted to take the relationship to the next level. 😭🤓 I'm sorry, beautiful. I promise my hugs are better than my jokes. 💜"
+};
+document.querySelectorAll(".need").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".need").forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+ const box=document.getElementById("response");box.textContent=replies[button.dataset.kind];box.classList.remove("visible");requestAnimationFrame(()=>box.classList.add("visible"));
+}));
+const affirmations=[
+"“You are allowed to have hard days and still be the wonderful woman I adore.”",
+"“You don't have to do everything today. One little step is enough.”",
+"“I see your strength, even on the days you feel like you have none.”",
+"“You are beautiful in every season, every mood, every version of you.”",
+"“Whatever comes, you have a teammate in me. Always.”"
+];
+let affirmationIndex=0;
+document.getElementById("affirmButton").addEventListener("click",()=>{
+ affirmationIndex=(affirmationIndex+1)%affirmations.length;
+ document.getElementById("affirmation").textContent=affirmations[affirmationIndex];
+});
+let breathing=false,breathTimer=null,remaining=60,phaseTimer=null;
+const circle=document.getElementById("breathCircle"),word=document.getElementById("breathWord"),status=document.getElementById("breathStatus"),breathButton=document.getElementById("breathButton");
+function stopBreathing(done=false){
+ breathing=false;clearInterval(breathTimer);clearTimeout(phaseTimer);circle.className="breath-circle";word.textContent=done?"Lovely.":"Ready?";status.textContent=done?"That's enough for now. Take that softer feeling with you. I'm proud of you. 💜":"A gentle breathing reset. No pressure, just a moment for you.";breathButton.textContent="Start a calm minute";
+}
+function runPhase(){
+ if(!breathing)return;
+ const inhale=word.dataset.phase!=="in";
+ word.dataset.phase=inhale?"in":"out";
+ word.textContent=inhale?"Breathe in":"Breathe out";
+ circle.className="breath-circle "+(inhale?"inhale":"exhale");
+ phaseTimer=setTimeout(runPhase,4000);
+}
+breathButton.addEventListener("click",()=>{
+ if(breathing){stopBreathing();return;}
+ breathing=true;remaining=60;word.dataset.phase="out";breathButton.textContent="Stop";status.textContent="A slow breath in… and a slow breath out. You are safe to pause.";
+ runPhase();breathTimer=setInterval(()=>{remaining--;if(remaining<=0)stopBreathing(true);},1000);
+});
 </script>
-</body></html>
+</body>
+</html>
